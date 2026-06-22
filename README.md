@@ -1,4 +1,4 @@
-# Article Analyzer — Building NLP Foundations with Python
+# Article Analyzer — Lightweight Python NLP Tool
 
 A practical exploration into text analysis and natural language processing fundamentals. This project demonstrates how to extract meaningful insights from unstructured text using Python's standard library, with a focus on regex patterns, defensive programming, and algorithmic thinking.
 
